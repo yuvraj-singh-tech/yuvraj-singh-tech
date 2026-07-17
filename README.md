@@ -1,7 +1,7 @@
 <h1 align="center">Hey 👋 I'm Yuvraj Singh</h1>
 
 <p align="center">
-Final Year Electronics & Communication Engineering Student
+B.Tech Electronics & Communication Engineering Graduate
 </p>
 
 <p align="center">
