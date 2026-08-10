@@ -1,5 +1,5 @@
 <!-- ============================================================
-     YUVRAJ SINGH · GITHUB PROFILE
+     YUVRAJ SINGH · HARDWARE ENGINEERING PORTFOLIO
      RTL · FPGA · ASIC · RISC-V · AI HARDWARE
 ============================================================= -->
 
@@ -7,12 +7,12 @@
 
 <img
   width="100%"
-  src="https://capsule-render.vercel.app/api?type=transparent&height=130&text=Yuvraj%20Singh&fontSize=58&fontColor=F5C542&fontAlignY=48&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=transparent&height=125&text=Yuvraj%20Singh&fontSize=58&fontColor=F5C542&fontAlignY=48&animation=fadeIn"
   alt="Yuvraj Singh"
 />
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=750&color=F5C542&center=true&vCenter=true&width=900&height=45&lines=I+build+digital+systems+from+architecture+to+silicon.;RTL+%E2%86%92+Verification+%E2%86%92+Timing+%E2%86%92+Physical+Design;RISC-V+SoCs+%C2%B7+GPU+%C2%B7+AI+Accelerators+%C2%B7+FPGA;Turning+architecture+into+measurable+hardware."
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=700&color=F5C542&center=true&vCenter=true&width=920&height=46&lines=I+build+digital+systems+from+architecture+to+silicon.;RISC-V+SoCs+%C2%B7+GPU+%C2%B7+AI+Accelerators+%C2%B7+FPGA;RTL+%E2%86%92+Verification+%E2%86%92+Timing+%E2%86%92+Physical+Design;Turning+architecture+into+measurable+hardware."
   alt="Engineering focus"
 />
 
@@ -56,147 +56,61 @@
 
 <div align="center">
 
-### *Building. Verifying. Closing timing. Shipping the next system.*
+### `PUBLIC BUILD SIGNAL // ACTIVE`
+
+*Code is only interesting when it becomes something that works.*
+
+<br>
 
 <img
   width="96%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=yuvraj-singh-tech&bg_color=0D1117&color=F5C542&line=F5C542&point=FFFFFF&area=true&area_color=7A5C00&title_color=F5C542&hide_border=true&custom_title=Yuvraj%20Singh%20%7C%20Live%20Build%20Activity"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuvraj-singh-tech&theme=github_dark"
+  alt="Yuvraj Singh GitHub profile activity"
+/>
+
+<br>
+
+<table>
+<tr>
+
+<td width="50%" align="center">
+
+<img
+  width="100%"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yuvraj-singh-tech&theme=github_dark"
+  alt="GitHub statistics"
+/>
+
+</td>
+
+<td width="50%" align="center">
+
+<img
+  width="100%"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yuvraj-singh-tech&theme=github_dark&utcOffset=5.5"
+  alt="GitHub productive time"
+/>
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+<img
+  width="96%"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=yuvraj-singh-tech&bg_color=0D1117&color=F5C542&line=F5C542&point=FFFFFF&area=true&area_color=7A5C00&title_color=F5C542&hide_border=true&custom_title=Live%20Build%20Activity"
   alt="Live GitHub engineering activity"
 />
 
-<table>
-<tr>
-
-<td width="52%" align="center">
-
-<img
-  width="100%"
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuvraj-singh-tech&theme=github_dark"
-  alt="GitHub engineering profile"
-/>
-
-</td>
-
-<td width="48%" align="center">
-
-<img
-  width="100%"
-  src="https://streak-stats.demolab.com?user=yuvraj-singh-tech&hide_border=true&background=0D1117&ring=F5C542&fire=FFB000&currStreakLabel=F5C542&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"
-  alt="GitHub contribution streak"
-/>
-
-</td>
-
-</tr>
-</table>
+<br>
 
 <sub>
-Live panels update from public GitHub activity.
+Public repositories · commits · active builds · engineering progress
 </sub>
 
 </div>
-
----
-
-## ⚡ Engineering Snapshot
-
-<table>
-<tr>
-
-<td align="center" width="20%">
-<h3>100 MHz</h3>
-<sub>RISC-V GPU ASIC<br>post-route closure</sub>
-</td>
-
-<td align="center" width="20%">
-<h3>32 × 32</h3>
-<sub>INT8 systolic<br>AI accelerator</sub>
-</td>
-
-<td align="center" width="20%">
-<h3>1,024</h3>
-<sub>parallel INT8<br>MAC elements</sub>
-</td>
-
-<td align="center" width="20%">
-<h3>150 MHz</h3>
-<sub>NNGA FPGA<br>timing closure</sub>
-</td>
-
-<td align="center" width="20%">
-<h3>1 kHz</h3>
-<sub>deterministic FPGA<br>control loop</sub>
-</td>
-
-</tr>
-</table>
-
-<table>
-<tr>
-
-<td align="center" width="25%">
-<b>RTL → GDSII</b><br>
-<sub>SKY130B implementation</sub>
-</td>
-
-<td align="center" width="25%">
-<b>5 Hard SRAMs</b><br>
-<sub>macro-integrated SoC</sub>
-</td>
-
-<td align="center" width="25%">
-<b>First Author</b><br>
-<sub>Springer Silicon</sub>
-</td>
-
-<td align="center" width="25%">
-<b>BEL Bengaluru</b><br>
-<sub>FPGA engineering</sub>
-</td>
-
-</tr>
-</table>
-
----
-
-# ◇ BUILDING HARDWARE, END TO END
-
-I’m an **Electronics & Communication Engineering graduate** focused on digital hardware and computer architecture.
-
-I’m most interested in systems where the work does not stop after writing RTL.
-
-I like carrying an idea through the entire engineering path:
-
-```text
-                  IDEA
-                    │
-                    ▼
-              ARCHITECTURE
-                    │
-                    ▼
-                   RTL
-                    │
-                    ▼
-              VERIFICATION
-                    │
-                    ▼
-          FIRMWARE / SOFTWARE
-                    │
-                    ▼
-           SYNTHESIS + TIMING
-                    │
-                    ▼
-          FPGA / PHYSICAL DESIGN
-                    │
-                    ▼
-            MEASURED HARDWARE
-```
-
-My work spans **RISC-V SoCs, programmable graphics, neural-network accelerators, real-time FPGA systems, digital control and microelectronics research**.
-
-What fascinates me most is the boundary where an architectural idea becomes physical reality:
-
-> **datapaths · memory movement · latency · timing paths · compute efficiency · silicon**
 
 ---
 
@@ -219,9 +133,9 @@ What fascinates me most is the boundary where an architectural idea becomes phys
 
 <td width="67%" valign="top">
 
-### A programmable GPU SoC taken all the way to physical implementation.
+### A programmable GPU SoC taken from architecture to physical implementation.
 
-RV-GPSoC integrates a **PicoRV32 RISC-V processor** with a custom raster graphics pipeline, firmware, hard SRAM and UART.
+RV-GPSoC integrates a **PicoRV32 RISC-V processor** with a custom raster graphics pipeline, bare-metal firmware, hard SRAM and UART.
 
 ```text
 PicoRV32
@@ -255,23 +169,23 @@ UART Export
 
 - hardware triangle setup
 - 2 × 2 quad rasterization
-- programmable four-lane shader
-- SRAM-backed framebuffer
+- programmable four-lane SIMT shader
+- SRAM-backed RGB565 framebuffer
 - memory-mapped GPU commands
 - interrupts and completion tags
 - bare-metal RISC-V firmware
-- CPU → GPU → framebuffer → UART end-to-end verification
+- CPU → GPU → framebuffer → UART verification
 
 **Physical implementation:**
 
 - SKY130B
 - 5 hard SRAM macros
 - placement / CTS / routing
-- SPEF extraction
+- SPEF parasitic extraction
 - 9-corner timing analysis
 - KLayout full-GDS DRC
 - hierarchical SRAM-aware LVS
-- final GDSII
+- final GDSII generation
 
 </td>
 
@@ -358,7 +272,7 @@ SystemVerilog → Firmware → Verification → Synthesis → P&R → STA → DR
 
 NNGA uses a **32 × 32 INT8 systolic array** to accelerate matrix computation for neural-network inference.
 
-Instead of hardwiring one CNN architecture into RTL, software transforms convolution workloads into GEMM operations that can be executed by the reusable hardware engine.
+Instead of hardwiring one CNN architecture into RTL, software transforms convolution workloads into GEMM operations executed by the reusable hardware engine.
 
 ```text
 Neural-Network Workload
@@ -544,13 +458,13 @@ Safety-oriented SystemVerilog architecture with:
 Programmable waveform-generation architecture:
 
 - DDS
-- FTW control
+- frequency tuning-word control
 - phase accumulator
 - sine / cosine LUT
 - scenario FSM
 - MATLAB analysis
 
-**100 MHz · KC705**
+**100 MHz · Xilinx KC705**
 
 <br>
 
@@ -566,6 +480,14 @@ Programmable waveform-generation architecture:
 ---
 
 # 🏢 Experience
+
+<div align="center">
+
+### `INDUSTRY // RESEARCH // HARDWARE`
+
+</div>
+
+<br>
 
 ## `01 // INDUSTRY`
 
@@ -618,7 +540,7 @@ The work covered programmable chirp generation, RTL control logic, FPGA implemen
 
 Worked on **piezoresistive MEMS pressure-sensor modeling** using COMSOL Multiphysics and emerging 2D materials.
 
-The research developed into my **first-author Springer journal publication**.
+The work developed into my **first-author Springer journal publication**.
 
 <br>
 
@@ -665,49 +587,152 @@ Worked on experimental precision-motion hardware and control-system development 
 
 <div align="center">
 
-### `FIRST AUTHOR // JOURNAL`
+### `RESEARCH // MICROELECTRONICS`
 
-## *Comparative Study of Novel 2D Materials-Based MEMS Piezoresistive Pressure Sensor*
+# 🥇 First-Author Journal Publication
 
-### Silicon · Springer Nature · 2026
+### *Comparative Study of Novel 2D Materials-Based MEMS Piezoresistive Pressure Sensor*
 
-</div>
+**Silicon · Springer Nature · 2026**
 
-The work compares the piezoresistive response of:
+<br>
 
-```text
-Boron-Doped Graphene
-        │
-       MXene
-        │
-Single-Crystal Silicon
-        │
-    Poly-Silicon
-```
+<img
+  src="https://img.shields.io/badge/FIRST%20AUTHOR-Yuvraj%20Singh-F5C542?style=flat-square&logoColor=black"
+  height="22">
 
-for MEMS pressure sensing using multiphysics modeling.
+&nbsp;
 
-<div align="center">
+<img
+  src="https://img.shields.io/badge/DOMAIN-MEMS%20Sensors-8250DF?style=flat-square"
+  height="22">
 
-<a href="https://doi.org/10.1007/s12633-026-03699-z">
-<img src="https://img.shields.io/badge/SPRINGER-READ%20THE%20PAPER-F5C542?style=for-the-badge&logo=springer&logoColor=black">
-</a>
+&nbsp;
 
-<br><br>
-
-<sub>DOI · 10.1007/s12633-026-03699-z</sub>
+<img
+  src="https://img.shields.io/badge/METHOD-Multiphysics-1F6FEB?style=flat-square"
+  height="22">
 
 </div>
 
 <br>
 
-### 📄 Conference Research
+<table>
+<tr>
 
-**Modeling of Nonlinear Memristive Dynamics with a Sigmoid Based Window Function**
+<td width="64%" valign="top">
 
-*ICNARI 2026 · NIT Patna*
+### Research Focus
 
-Research on nonlinear memristive-device behavior using a sigmoid-based window function.
+The study investigates the behavior of emerging and conventional piezoresistive materials for **MEMS pressure-sensor architectures** through multiphysics modeling.
+
+Four material systems were evaluated:
+
+```text
+              PIEZORESISTIVE MATERIAL STUDY
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+          ▼              ▼              ▼
+ Boron-Doped         MXene         Conventional
+   Graphene                           Silicon
+                                        │
+                              ┌─────────┴─────────┐
+                              ▼                   ▼
+                       Single-Crystal         Poly-Si
+                          Silicon
+```
+
+The work combines:
+
+- MEMS sensor architecture
+- structural mechanics
+- piezoresistive behavior
+- emerging 2D materials
+- COMSOL Multiphysics simulation
+- comparative device analysis
+
+</td>
+
+<td width="36%" align="center">
+
+### `PUBLICATION // 2026`
+
+<br>
+
+**First Author**
+
+<br><br>
+
+**Springer Nature**
+
+<br>
+
+<sub>Silicon</sub>
+
+<br><br>
+
+**MEMS**
+
+<br>
+
+<sub>Piezoresistive Sensors</sub>
+
+<br><br>
+
+**2D Materials**
+
+<br>
+
+<sub>Device Research</sub>
+
+<br><br>
+
+<a href="https://doi.org/10.1007/s12633-026-03699-z">
+<img src="https://img.shields.io/badge/READ-THE%20PAPER-F5C542?style=for-the-badge&logo=springer&logoColor=black">
+</a>
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
+<sub>DOI</sub>
+
+### [`10.1007/s12633-026-03699-z`](https://doi.org/10.1007/s12633-026-03699-z)
+
+</div>
+
+---
+
+### `RESEARCH // 02`
+
+## 📄 Conference Research
+
+### *Modeling of Nonlinear Memristive Dynamics with a Sigmoid Based Window Function*
+
+**ICNARI 2026 · NIT Patna**
+
+Research focused on modeling **nonlinear memristive-device dynamics** using a sigmoid-based window function.
+
+```text
+Memristive Device
+       │
+       ▼
+Nonlinear Dynamics
+       │
+       ▼
+Sigmoid Window Model
+       │
+       ▼
+Behavioral Analysis
+```
+
+`Memristors` · `Nonlinear Modeling` · `Device Dynamics`
 
 ---
 
@@ -811,15 +836,18 @@ And then build the next version better.
 <br>
 
 <img
-  src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=Let's%20Build%20Something%20Worth%20Building.&fontSize=25&fontColor=F5C542&fontAlignY=50"
+  src="https://capsule-render.vercel.app/api?type=transparent&height=85&text=Let's%20Build%20Something%20Worth%20Building.&fontSize=25&fontColor=F5C542&fontAlignY=50"
   width="100%"
   alt="Let's build something worth building"
 />
 
-<i>
-Interested in RTL, computer architecture, FPGA, ASIC, RISC-V,
-AI hardware and ambitious engineering systems.
-</i>
+### *Engineering gets interesting when ambitious ideas become real systems.*
+
+<br>
+
+<sub>
+RTL · Computer Architecture · FPGA · ASIC · RISC-V · AI Hardware
+</sub>
 
 <br><br>
 
@@ -836,24 +864,24 @@ AI hardware and ambitious engineering systems.
 &nbsp;
 
 <a href="https://github.com/yuvraj-singh-tech">
-<img src="https://img.shields.io/badge/GitHub-EXPLORE%20MY%20BUILDS-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-EXPLORE%20THE%20BUILDS-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
-<br><br>
+<br><br><br>
 
 ### `Architecture → RTL → Verification → Timing → Hardware`
 
 <br>
 
 <sub>
-© 2026 Yuvraj Singh · Building digital systems from architecture to silicon.
+© 2026 Yuvraj Singh · Digital hardware from architecture to implementation.
 </sub>
 
 <br><br>
 
 <img
   width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:F5C542,50:B8860B,100:0D1117"
+  src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:F5C542,45:B8860B,100:0D1117"
 />
 
 </div>
