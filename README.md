@@ -12,7 +12,7 @@
 />
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=700&color=F5C542&center=true&vCenter=true&width=920&height=46&lines=I+build+digital+systems+from+architecture+to+silicon.;RISC-V+SoCs+%C2%B7+GPU+%C2%B7+AI+Accelerators+%C2%B7+FPGA;RTL+%E2%86%92+Verification+%E2%86%92+Timing+%E2%86%92+Physical+Design;Turning+architecture+into+measurable+hardware."
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=750&color=F5C542&center=true&vCenter=true&width=920&height=48&lines=I+build+digital+systems+from+architecture+to+silicon.;RISC-V+SoCs+%C2%B7+GPU+%C2%B7+AI+Accelerators+%C2%B7+FPGA;RTL+%E2%86%92+Verification+%E2%86%92+Timing+%E2%86%92+Physical+Design;Turning+architecture+into+measurable+hardware."
   alt="Engineering focus"
 />
 
@@ -22,31 +22,11 @@
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/yuvraj-singh-03622a1ab">
-<img height="20" src="https://img.shields.io/badge/LinkedIn-Yuvraj%20Singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
-</a>
-&nbsp;
-<a href="mailto:singhyuvraj8637@gmail.com">
-<img height="20" src="https://img.shields.io/badge/Email-Connect-EA4335?style=flat-square&logo=gmail&logoColor=white">
-</a>
-&nbsp;
-<a href="https://github.com/yuvraj-singh-tech">
-<img height="20" src="https://img.shields.io/badge/GitHub-Hardware%20Portfolio-181717?style=flat-square&logo=github&logoColor=white">
-</a>
+<sub>
+Architecture → RTL → Verification → Timing → Implementation
+</sub>
 
 <br><br>
-
-<sub>
-<a href="#-featured-builds">Featured Builds</a>
-&nbsp;◆&nbsp;
-<a href="#-experience">Experience</a>
-&nbsp;◆&nbsp;
-<a href="#-research--publications">Research</a>
-&nbsp;◆&nbsp;
-<a href="#-engineering-stack">Stack</a>
-&nbsp;◆&nbsp;
-<a href="#-connect">Connect</a>
-</sub>
 
 </div>
 
@@ -58,14 +38,17 @@
 
 ### `PUBLIC BUILD SIGNAL // ACTIVE`
 
-*Code is only interesting when it becomes something that works.*
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2100&pause=500&color=8B949E&center=true&vCenter=true&width=950&height=40&lines=BUILD+STREAM+%2F%2F+RTL+%C2%B7+FPGA+%C2%B7+ASIC+%C2%B7+RISC-V+%C2%B7+AI+HARDWARE;ACTIVE+SYSTEMS+%2F%2F+GPU+SoC+%C2%B7+AI+ACCELERATOR+%C2%B7+REAL-TIME+RTL;ENGINEERING+LOOP+%2F%2F+DESIGN+%E2%86%92+VERIFY+%E2%86%92+CLOSE+%E2%86%92+MEASURE;CURRENT+MODE+%2F%2F+BUILDING+SYSTEMS+THAT+HAVE+TO+PROVE+THEMSELVES"
+  alt="Live engineering stream"
+/>
 
 <br>
 
 <img
   width="96%"
   src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuvraj-singh-tech&theme=github_dark"
-  alt="Yuvraj Singh GitHub profile activity"
+  alt="Yuvraj Singh GitHub engineering activity"
 />
 
 <br>
@@ -78,7 +61,7 @@
 <img
   width="100%"
   src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yuvraj-singh-tech&theme=github_dark"
-  alt="GitHub statistics"
+  alt="GitHub engineering statistics"
 />
 
 </td>
@@ -88,7 +71,7 @@
 <img
   width="100%"
   src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yuvraj-singh-tech&theme=github_dark&utcOffset=5.5"
-  alt="GitHub productive time"
+  alt="Engineering activity timeline"
 />
 
 </td>
@@ -100,15 +83,19 @@
 
 <img
   width="96%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=yuvraj-singh-tech&bg_color=0D1117&color=F5C542&line=F5C542&point=FFFFFF&area=true&area_color=7A5C00&title_color=F5C542&hide_border=true&custom_title=Live%20Build%20Activity"
-  alt="Live GitHub engineering activity"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=yuvraj-singh-tech&bg_color=0D1117&color=8B949E&line=F5C542&point=FFFFFF&area=true&area_color=6B5200&title_color=F5C542&hide_border=true&radius=8&height=260&days=40&custom_title=BUILD%20ACTIVITY%20%2F%2F%20LAST%2040%20DAYS"
+  alt="Live GitHub build activity"
 />
 
 <br>
 
 <sub>
-Public repositories · commits · active builds · engineering progress
+COMMITS · REPOSITORIES · ITERATION · BUILD CADENCE
 </sub>
+
+<br>
+
+<i>Every graph above is driven by public development activity — not manually entered project metrics.</i>
 
 </div>
 
@@ -207,6 +194,11 @@ UART Export
 
 <br><br>
 
+**5 SRAMs**  
+<sub>hard macros</sub>
+
+<br><br>
+
 **0 / 0**  
 <sub>setup / hold violations</sub>
 
@@ -298,7 +290,9 @@ Neural-Network Workload
 
 **Architecture:**
 
-- 1,024 INT8 MAC processing elements
+- 32 × 32 systolic compute array
+- 1,024 processing elements
+- INT8 arithmetic
 - tiled GEMM execution
 - on-chip buffering
 - accumulation
@@ -330,7 +324,7 @@ Neural-Network Workload
 <br><br>
 
 **1,024**  
-<sub>INT8 MAC elements</sub>
+<sub>processing elements</sub>
 
 <br><br>
 
@@ -485,6 +479,8 @@ Programmable waveform-generation architecture:
 
 ### `INDUSTRY // RESEARCH // HARDWARE`
 
+*Engineering experience across FPGA systems, microelectronics research and experimental hardware.*
+
 </div>
 
 <br>
@@ -587,30 +583,40 @@ Worked on experimental precision-motion hardware and control-system development 
 
 <div align="center">
 
-### `RESEARCH // MICROELECTRONICS`
+### `RESEARCH RECORD // DEVICES → MODELING → PUBLICATION`
+
+*Exploring hardware not only at the architecture level — but down to materials, devices and physical behavior.*
+
+<br>
 
 # 🥇 First-Author Journal Publication
 
-### *Comparative Study of Novel 2D Materials-Based MEMS Piezoresistive Pressure Sensor*
+## *Comparative Study of Novel 2D Materials-Based MEMS Piezoresistive Pressure Sensor*
 
-**Silicon · Springer Nature · 2026**
+### **Silicon · Springer Nature · 2026**
 
 <br>
 
 <img
-  src="https://img.shields.io/badge/FIRST%20AUTHOR-Yuvraj%20Singh-F5C542?style=flat-square&logoColor=black"
+  src="https://img.shields.io/badge/FIRST%20AUTHOR-Yuvraj%20Singh-F5C542?style=flat-square"
   height="22">
 
 &nbsp;
 
 <img
-  src="https://img.shields.io/badge/DOMAIN-MEMS%20Sensors-8250DF?style=flat-square"
+  src="https://img.shields.io/badge/FIELD-MEMS%20%2F%20Sensors-8250DF?style=flat-square"
   height="22">
 
 &nbsp;
 
 <img
-  src="https://img.shields.io/badge/METHOD-Multiphysics-1F6FEB?style=flat-square"
+  src="https://img.shields.io/badge/METHOD-COMSOL%20Multiphysics-1F6FEB?style=flat-square"
+  height="22">
+
+&nbsp;
+
+<img
+  src="https://img.shields.io/badge/FOCUS-2D%20Materials-238636?style=flat-square"
   height="22">
 
 </div>
@@ -620,71 +626,81 @@ Worked on experimental precision-motion hardware and control-system development 
 <table>
 <tr>
 
-<td width="64%" valign="top">
+<td width="65%" valign="top">
 
-### Research Focus
+### ◇ The Research
 
-The study investigates the behavior of emerging and conventional piezoresistive materials for **MEMS pressure-sensor architectures** through multiphysics modeling.
-
-Four material systems were evaluated:
+The work evaluates emerging and conventional piezoresistive materials for **MEMS pressure-sensor design** through structural and electrical multiphysics analysis.
 
 ```text
-              PIEZORESISTIVE MATERIAL STUDY
+                  MEMS PRESSURE SENSOR
+                         │
+                         ▼
+               PIEZORESISTIVE RESPONSE
                          │
           ┌──────────────┼──────────────┐
           │              │              │
           ▼              ▼              ▼
- Boron-Doped         MXene         Conventional
-   Graphene                           Silicon
-                                        │
-                              ┌─────────┴─────────┐
-                              ▼                   ▼
-                       Single-Crystal         Poly-Si
-                          Silicon
+       BDG            MXene        Silicon Family
+                                         │
+                                  ┌──────┴──────┐
+                                  ▼             ▼
+                               SC-Si         Poly-Si
 ```
 
-The work combines:
+The study connects:
 
-- MEMS sensor architecture
-- structural mechanics
-- piezoresistive behavior
-- emerging 2D materials
-- COMSOL Multiphysics simulation
-- comparative device analysis
+**material properties**
+
+↓
+
+**mechanical stress response**
+
+↓
+
+**piezoresistive behaviour**
+
+↓
+
+**device-level sensor performance**
+
+<br>
+
+`MEMS` · `2D Materials` · `Piezoresistivity` · `COMSOL` · `Device Modeling`
 
 </td>
 
-<td width="36%" align="center">
+<td width="35%" align="center">
 
-### `PUBLICATION // 2026`
+### `PAPER // 2026`
 
 <br>
 
-**First Author**
+**FIRST AUTHOR**
 
 <br><br>
 
-**Springer Nature**
-
-<br>
+**SPRINGER NATURE**
 
 <sub>Silicon</sub>
 
 <br><br>
 
-**MEMS**
+**4**
 
-<br>
-
-<sub>Piezoresistive Sensors</sub>
+<sub>material systems compared</sub>
 
 <br><br>
 
-**2D Materials**
+**0–100 kPa**
 
-<br>
+<sub>pressure range studied</sub>
 
-<sub>Device Research</sub>
+<br><br>
+
+**MULTIPHYSICS**
+
+<sub>device-level modeling</sub>
 
 <br><br>
 
@@ -701,38 +717,53 @@ The work combines:
 
 <div align="center">
 
-<sub>DOI</sub>
+<sub>PERMANENT PUBLICATION IDENTIFIER</sub>
 
-### [`10.1007/s12633-026-03699-z`](https://doi.org/10.1007/s12633-026-03699-z)
+### [`DOI // 10.1007/s12633-026-03699-z`](https://doi.org/10.1007/s12633-026-03699-z)
 
 </div>
 
+<br>
+
 ---
+
+<div align="center">
 
 ### `RESEARCH // 02`
 
-## 📄 Conference Research
+## 📄 Nonlinear Memristive Dynamics
 
 ### *Modeling of Nonlinear Memristive Dynamics with a Sigmoid Based Window Function*
 
 **ICNARI 2026 · NIT Patna**
 
-Research focused on modeling **nonlinear memristive-device dynamics** using a sigmoid-based window function.
+</div>
+
+<br>
+
+Research into nonlinear memristive-device behavior using a sigmoid-based window function to model state evolution.
 
 ```text
 Memristive Device
-       │
-       ▼
-Nonlinear Dynamics
-       │
-       ▼
-Sigmoid Window Model
-       │
-       ▼
-Behavioral Analysis
+        │
+        ▼
+ State Evolution
+        │
+        ▼
+Nonlinear Boundary Behaviour
+        │
+        ▼
+ Sigmoid Window Function
+        │
+        ▼
+ Behavioral Modeling
 ```
 
-`Memristors` · `Nonlinear Modeling` · `Device Dynamics`
+<div align="center">
+
+`Memristors` · `Nonlinear Systems` · `Device Modeling`
+
+</div>
 
 ---
 
@@ -771,6 +802,61 @@ Behavioral Analysis
 <img height="22" src="https://img.shields.io/badge/Verilator-Simulation-238636?style=flat-square">
 <img height="22" src="https://img.shields.io/badge/PyTorch-AI-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
 <img height="22" src="https://img.shields.io/badge/MATLAB-Analysis-E16737?style=flat-square">
+
+</div>
+
+---
+
+# ◈ LIVE CODE MATRIX
+
+<div align="center">
+
+### `PUBLIC REPOSITORY TELEMETRY // LIVE`
+
+*What I build is better represented by the code itself than by a static list of technologies.*
+
+<br>
+
+<table>
+<tr>
+
+<td width="50%" align="center">
+
+<img
+  width="100%"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yuvraj-singh-tech&theme=github_dark"
+  alt="Languages across public repositories"
+/>
+
+<br>
+
+<sub>LANGUAGE FOOTPRINT // PUBLIC REPOSITORIES</sub>
+
+</td>
+
+<td width="50%" align="center">
+
+<img
+  width="100%"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yuvraj-singh-tech&theme=github_dark"
+  alt="Languages across GitHub commits"
+/>
+
+<br>
+
+<sub>COMMIT FOOTPRINT // DEVELOPMENT ACTIVITY</sub>
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2300&pause=650&color=F5C542&center=true&vCenter=true&width=920&height=38&lines=SYSTEMVERILOG+%2F%2F+DIGITAL+ARCHITECTURE;PYTHON+%2F%2F+VERIFICATION+%2B+AUTOMATION;C+%2F%2F+BARE-METAL+FIRMWARE;TCL+%2F%2F+IMPLEMENTATION+AUTOMATION;HARDWARE+%2B+SOFTWARE+%2F%2F+ONE+ENGINEERING+STACK"
+  alt="Engineering language matrix"
+/>
 
 </div>
 
@@ -836,23 +922,23 @@ And then build the next version better.
 <br>
 
 <img
-  src="https://capsule-render.vercel.app/api?type=transparent&height=85&text=Let's%20Build%20Something%20Worth%20Building.&fontSize=25&fontColor=F5C542&fontAlignY=50"
+  src="https://capsule-render.vercel.app/api?type=transparent&height=90&text=Let's%20Build%20Something%20Worth%20Building.&fontSize=26&fontColor=F5C542&fontAlignY=50"
   width="100%"
   alt="Let's build something worth building"
 />
 
-### *Engineering gets interesting when ambitious ideas become real systems.*
+### *Ambitious ideas. Deep engineering. Real systems.*
 
 <br>
 
-<sub>
-RTL · Computer Architecture · FPGA · ASIC · RISC-V · AI Hardware
-</sub>
+Whether the problem is a datapath, accelerator, RISC-V SoC, FPGA system or silicon implementation —
+
+**I’m always interested in conversations with people building technology that has to work in the real world.**
 
 <br><br>
 
 <a href="https://www.linkedin.com/in/yuvraj-singh-03622a1ab">
-<img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+<img src="https://img.shields.io/badge/LinkedIn-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
 &nbsp;
@@ -869,19 +955,19 @@ RTL · Computer Architecture · FPGA · ASIC · RISC-V · AI Hardware
 
 <br><br><br>
 
-### `Architecture → RTL → Verification → Timing → Hardware`
+### `ARCHITECTURE → RTL → VERIFICATION → TIMING → HARDWARE`
 
 <br>
 
 <sub>
-© 2026 Yuvraj Singh · Digital hardware from architecture to implementation.
+Yuvraj Singh · Digital hardware from architecture to implementation.
 </sub>
 
 <br><br>
 
 <img
   width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:F5C542,45:B8860B,100:0D1117"
+  src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:F5C542,35:B8860B,70:4B3900,100:0D1117"
 />
 
 </div>
